@@ -1,0 +1,27 @@
+SWYNEX tech Project:-
+
+Operations performed on Retail sales CSV Sheet:-
+
+Step1:-
+
+Firstly Created a Copy of the Original File and Saved as Retail_sales_cleaned.xlsx file format because i am working on WPS tool where after any formatting done on file then need to save it as xlsx file format.
+
+Step2:-
+
+Then I have check the count of Rows initially it is 525 Rows. After that check Duplicated OrderID and highlighted them after that deleted those duplicate values with keeping First occurrence. After Deleting duplicated value 5oo Rows remains.
+
+Step3:-
+
+Then I check Date column their Format is given value as DD-MM-YYYY ,I have changed that format according to requirement like as YYYY-MM-DD.
+
+Step4:-
+
+I have inserted new Column after unit_price as "quantity X unit_price". After that i have performed calculation between those two columns and stored output in that newly created column. At that time i realized where unit_price having Blank value outcome is 0 then i have decided to remove blank cell rows.
+
+Step5:-
+
+I moved to unit_price column ,there i have checked Initially 10 rows are Blank but after removing duplicate rows from OrderID there was 8 rows. I have selected those Blank cells and removed from table. Now Finally We have 492 Records in sheet.
+
+Step6:-
+
+I have also checked category column there i observed 'home' value cell giving alert as 'empty string value' like that then i cleared those empty string value and also replaced value 'home' as 'Home'.
