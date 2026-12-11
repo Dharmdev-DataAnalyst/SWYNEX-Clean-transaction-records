@@ -80,36 +80,36 @@ I have also checked category column there i observed 'home' value cell giving al
 
 ### Key Outcomes
 
-Duplicate records identified and removed.
+♠ Duplicate records identified and removed.
 
-Missing values handled appropriately.
+♠ Missing values handled appropriately.
 
-Constraint violations corrected.
+♠ Constraint violations corrected.
 
-Empty string errors fixed.
+♠ Empty string errors fixed.
 
-Validation checks performed after cleaning.
+♠ Validation checks performed after cleaning.
 
-Improved overall data quality and reliability.
+♠ Improved overall data quality and reliability.
 
 ### Project Workflow
 
-Load the raw dataset.
+♦ Load the raw dataset.
 
-Inspect the dataset and identify data quality issues.
+♦ Inspect the dataset and identify data quality issues.
 
-Detect and remove duplicate records.
+♦ Detect and remove duplicate records.
 
-Handle missing values.
+♦ Handle missing values.
 
-Identify and fix constraint violations.
+♦ Identify and fix constraint violations.
 
-Detect and handle empty string values.
+♦ Detect and handle empty string values.
 
-Perform validation checks.
+♦ Perform validation checks.
 
-Generate the final cleaning summary.
+♦ Generate the final cleaning summary.
 
-Save the cleaned dataset.
+♦ Save the cleaned dataset.
 
 
