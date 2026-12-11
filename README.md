@@ -39,7 +39,7 @@ Improved dataset completeness.
 3. Constraint Violation Fixing
 
 Identified records that violated predefined data constraints.
-Corrected invalid or inconsistent values.
+Corrected invalid or inconsistent values and also deleted blank rows.
 Ensured that data follows the required rules and conditions.
 
 4. Empty String Value Error Fixing
@@ -64,7 +64,7 @@ Then I have check the count of Rows initially it is 525 Rows. After that check D
 
 Step3:-
 
-Then I check Date column their Format is given value as DD-MM-YYYY ,I have changed that format according to requirement like as YYYY-MM-DD.
+Then I check Date column their Format is given value as DD-MM-YYYY ,I have changed that format according to requirement like as YYYY-MM-DD and also value as Invalid Date,I have changed that format according to requirement like as YYYY-MM-DD and after that i have deleted those invalid Data value rows(9 rows deleted)
 
 Step4:-
 
