@@ -135,21 +135,30 @@ I have also checked category column there i observed 'home' value cell giving al
 1. Overall Sales Performance:-
    
 	-Total Net Sales reached 754,970 across 5 months.
+	
 	-A total of 483 transactions were recorded.
+	
 	-Total Gross Profit was 265,230.07.
+	
 	-The overall gross profit margin was approximately 35.13%.
 	
 2. April Recorded the Highest Sales:-
 
 	-April generated the highest net sales of 161,510.
+	
 	-February followed with 157,910 in net sales.
+	
 	-January recorded the lowest sales at 130,430.
+	
 	-This indicates strong sales performance during April.
 	
 3. May Had the Highest Number of Transactions:-	
 	
- -May recorded the highest number of transactions (101).
+    -May recorded the highest number of transactions (101).
+	
 	-April followed with 100 transactions.
+	
 	-March had the lowest transaction count (92).
+	
 	-Despite having the most transactions, May generated lower sales than February and April.
 
