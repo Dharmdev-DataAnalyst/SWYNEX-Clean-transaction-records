@@ -1,0 +1,13 @@
+SWYNEX tech Project Summary Task2:-
+
+Step1:- I have opened retail_sales_cleaned.xlsx file and found some case issues, So i have Formatted in Region and Category column.
+
+Step2:-I have made copy of that file(Workbook) and named it as AnalysisRetail_sales.xlsx and also renames sheet as modified file, then Started calculating Net Sales, Net Cost, Return Rate using the existing column values.
+
+Step3:-After that we needed months then i have also extracted month from Order_date.
+
+Step4:-And then We got Gross Profit and Gross Margin % using existing value columns.
+
+Step5:-I have made another sheet Group by Calculations there pivot tables according to need net sales and net Profits by Months, Region and Category.
+
+Step6:-Created one more sheet name as KPI Information and there i have calculated some KPIs mentioned from retails sales table.
