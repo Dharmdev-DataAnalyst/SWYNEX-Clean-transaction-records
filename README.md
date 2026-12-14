@@ -22,6 +22,10 @@ The project applies multiple data cleaning techniques, followed by validation ch
 
 6.Generate a summary of data cleaning and validation results.
 
+7.Formatted some inappropriate values of columns.
+
+8.Extracted and calculated some necessary columns 
+
 ### Data Cleaning Operations
 
 1. Duplicate Records Removal
@@ -47,6 +51,20 @@ Ensured that data follows the required rules and conditions.
 Detected empty string values ('') in the dataset.
 Replaced or handled empty strings appropriately.
 Prevented empty strings from being treated as valid data.
+
+###Data Analysis and operations
+
+1. I have opened retail_sales_cleaned.xlsx file and found some case issues, So i have Formatted in Region and Category column.
+
+2. I have made copy of that file(Workbook) and named it as AnalysisRetail_sales.xlsx and also renames sheet as modified file, then Started calculating Net Sales, Net Cost, Return Rate using the existing column values.
+
+3. After that we needed months then i have also extracted month from Order_date.
+
+4. And then We got Gross Profit and Gross Margin % using existing value columns.
+
+5. I have made another sheet Group by Calculations there pivot tables according to need net sales and net Profits by Months, Region and Category.
+
+6. Created one more sheet name as KPI Information and there i have calculated some KPIs mentioned from retails sales table.
 
 ✅ Data Validation Results
 
@@ -112,4 +130,26 @@ I have also checked category column there i observed 'home' value cell giving al
 
 ♦ Save the cleaned dataset.
 
+### Key Insights(Numerical Finding):-
+
+1. Overall Sales Performance:-
+   
+	-Total Net Sales reached 754,970 across 5 months.
+	-A total of 483 transactions were recorded.
+	-Total Gross Profit was 265,230.07.
+	-The overall gross profit margin was approximately 35.13%.
+	
+2. April Recorded the Highest Sales:-
+
+	-April generated the highest net sales of 161,510.
+	-February followed with 157,910 in net sales.
+	-January recorded the lowest sales at 130,430.
+	-This indicates strong sales performance during April.
+	
+3. May Had the Highest Number of Transactions:-	
+	
+ -May recorded the highest number of transactions (101).
+	-April followed with 100 transactions.
+	-March had the lowest transaction count (92).
+	-Despite having the most transactions, May generated lower sales than February and April.
 
