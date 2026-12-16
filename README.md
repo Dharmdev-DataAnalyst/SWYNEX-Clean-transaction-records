@@ -26,6 +26,8 @@ The project applies multiple data cleaning techniques, followed by validation ch
 
 8.Extracted and calculated some necessary columns 
 
+9.KPIs and Line Charts according to pivot tables built.
+
 ### Data Cleaning Operations
 
 1. Duplicate Records Removal
@@ -65,6 +67,10 @@ Prevented empty strings from being treated as valid data.
 5. I have made another sheet Group by Calculations there pivot tables according to need net sales and net Profits by Months, Region and Category.
 
 6. Created one more sheet name as KPI Information and there i have calculated some KPIs mentioned from retails sales table.
+
+7. I have created one more sheet name it as 'Filters with pivot tables' and extracted Net sales, Gross Profit, Return Rate, Margin % and filters added of months and Region.
+
+8.When i build KPIs at that time i have taken reference from pivot tables calculated necessary values.So that on applying filter and slicer after report connection value should Dynamically Change. 
 
 ✅ Data Validation Results
 
