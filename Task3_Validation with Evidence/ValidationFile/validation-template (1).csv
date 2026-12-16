@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence,
+T01,Normal input,Valid input is accepted and processed successfully.,right calculation happen after giving normal input.,Pass,,
+T02,Missing or empty input,margin % should give Div!0 error and also other related column value should  change ,As expected output display successfully.,Pass,,
+T03,Constraint violation,Monthly column value should show constraint violation issue.,As expected output display successfully.,Pass,,

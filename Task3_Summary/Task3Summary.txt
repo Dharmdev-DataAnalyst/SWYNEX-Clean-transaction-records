@@ -1,0 +1,15 @@
+SWYNEX tech Project Summary Task3:-
+
+Step1:-Firstly i have opened retail_sales_cleaned.xlsx file in Excel and after that i have added Gross Profit, Margin % and extracted Months from Date.
+
+Step2:-After Calculating Necessary columns and extraction formatting done on Margin % column value.
+
+Step3:-I have created one more sheet name it as 'Filters with pivot tables' and extracted Net sales, Gross Profit, Return Rate, Margin % and filters added of months and Region.
+
+Step4:-After that created another sheet as 'Pivot tables' and taken pivot tables of monthly category Profitability according to category, And also Slicer added of Region.
+
+Step5:-When creating pivot tables individually need to checked Data Model option so that later it get easy to report connection for slicer.
+
+Step6:-I have created one more sheet named as 'Dashboard with KPIs & Chart' where we placed KPIs and Line Charts with Slicers.
+
+Step7:-When i build KPIs at that time i have taken reference from pivot tables calculated necessary values. So that on applying filter and slicer after report connection value should Dynamically Change.
