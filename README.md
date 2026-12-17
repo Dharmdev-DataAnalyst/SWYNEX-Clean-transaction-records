@@ -1,4 +1,4 @@
-# SWYNEX-Clean-transaction-records
+# SWYNEX-Retail Sales Data Analysis
 
 ## SWYNEX tech Project:-
 
@@ -168,3 +168,30 @@ I have also checked category column there i observed 'home' value cell giving al
 	
 	-Despite having the most transactions, May generated lower sales than February and April.
 
+### Final Task Of this Project and closure on this :-
+
+> Analyzed retail sales data across regions, categories, and months.
+
+> Reviewed key KPIs: Net Sales, Gross Profit, Gross Margin, and Return Rate.
+
+> Identified top-performing regions and product categories.
+
+> Highlighted sales and profitability improvement opportunities.
+
+> Prepared a 6-slide stakeholder presentation covering:
+
+#### Business Questions & Scope
+1. Data Preparation
+2. Validated KPIs
+3. Key Findings
+4. Recommendations & Quantified Scenarios
+5. Limitations & Next Steps
+6. Outcome
+
+Converted dashboard insights into actionable business recommendations to support better retail decision-making.
+
+Status: Analysis and stakeholder presentation completed.
+
+### Author Name:
+
+Dharmdev Yadav
